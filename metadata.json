@@ -1,0 +1,7 @@
+{
+  "name": "Holiday Magic 3D",
+  "description": "A magical 3D holiday experience controlled by hand gestures. Use your webcam to interact with the floating particles and memories.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
